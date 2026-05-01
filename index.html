@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FootData — Analyse & Statistiques</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav>
+    <a href="#" class="nav-logo">FootData</a>
+    <ul class="nav-links">
+      <li><a href="#matchs">Matchs</a></li>
+      <li><a href="#stats">Stats</a></li>
+      <li><a href="#joueurs">Joueurs</a></li>
+      <li><a href="#classement">Classement</a></li>
+    </ul>
+    <span class="nav-badge">Ligue 1 · J31</span>
+  </nav>
+
+
+  <!-- ══ HERO ══ -->
+  <section id="hero">
+    <div class="container">
+
+      <div class="hero-meta">
+        <span class="tag tag-green">Live</span>
+        <span>Ligue 1 · Journée 31</span>
+      </div>
+
+      <h1>Les données qui <em>expliquent</em> le foot</h1>
+      <p class="hero-sub">Statistiques avancées, xG, pressing, heat maps — tout ce que la télé ne te montre pas.</p>
+
+      <div class="hero-cta">
+        <a href="#matchs" class="btn-primary">Voir les matchs</a>
+        <a href="#stats" class="btn-secondary">Explorer les stats</a>
+      </div>
+
+      <div class="hero-counters">
+        <div class="counter-item">
+          <span class="counter-num">2 847</span>
+          <span class="counter-label">Matchs analysés</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">142</span>
+          <span class="counter-label">Variables trackées</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">98 %</span>
+          <span class="counter-label">Précision xG</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-num">5</span>
+          <span class="counter-label">Ligues couvertes</span>
+        </div>
+      </div>
+
+    </div>
+    <!-- hero-bg.jpg : ajoute une photo de stade quand tu l'as -->
+    <div class="hero-bg" style="background-image: url('hero-bg.jpg');"></div>
+  </section>
+
+
+  <!-- ══ TICKER ══ -->
+  <div id="live-ticker">
+    <div class="ticker-wrap">
+      <span class="ticker-live">● J31</span>
+      <div class="ticker-match">
+        <img src="Angers.png" alt="Angers" class="club-logo" />
+        <span class="team-name">Angers</span>
+        <span class="score">0 — 3</span>
+        <span class="team-name">PSG</span>
+        <img src="PSG.png" alt="PSG" class="club-logo" />
+        <span class="match-time">Terminé</span>
+      </div>
+      <div class="ticker-stats">
+        <span>xG : 0.42 — 2.71</span>
+        <span>Possession : 38% — 62%</span>
+        <span>Tirs cadrés : 2 — 9</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══ STATS CLÉS ══ -->
+  <section id="stats">
+    <div class="container">
+
+      <h2 class="section-title">Stats de la <em>journée</em></h2>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Buts marqués</span>
+          <span class="kpi-num">31</span>
+          <span class="kpi-delta positive">+5 vs J30</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">xG total</span>
+          <span class="kpi-num">26.3</span>
+          <span class="kpi-delta positive">+0.8 vs moy.</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Passes réussies</span>
+          <span class="kpi-num">9 014</span>
+          <span class="kpi-delta positive">+4.2%</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Duels aériens gagnés</span>
+          <span class="kpi-num">398</span>
+          <span class="kpi-delta neutral">≈ moyenne</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Distance de pressing</span>
+          <span class="kpi-num">4.6 km</span>
+          <span class="kpi-delta positive">+0.4 vs moy.</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Cartons rouges</span>
+          <span class="kpi-num">2</span>
+          <span class="kpi-delta neutral">≈ moyenne</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══ MATCHS ══ -->
+  <section id="matchs">
+    <div class="container">
+
+      <h2 class="section-title">Matchs — <em>J31</em></h2>
+
+      <div class="matches-grid">
+
+        <!-- Match 1 -->
+        <article class="match-card match-finished">
+          <div class="match-header">
+            <span class="tag tag-gray">Terminé</span>
+            <span class="match-date">Ven. 25 avr. · 19h00</span>
+          </div>
+          <div class="match-body">
+            <div class="team">
+              <img src="Angers.png" alt="Angers" class="club-logo" />
+              <span class="team-name">Angers</span>
+            </div>
+            <div class="match-score">
+              <span class="score-main">0 — 3</span>
+              <span class="score-ht">Mi-temps : 0 — 2</span>
+            </div>
+            <div class="team team-right">
+              <span class="team-name">PSG</span>
+              <img src="PSG.png" alt="PSG" class="club-logo" />
+            </div>
+          </div>
+          <div class="match-footer">
+            <span>xG : 0.42 — 2.71</span>
+            <span>Possession : 38% — 62%</span>
+            <a href="#" class="btn-link">Analyse →</a>
+          </div>
+        </article>
+
+        <!-- Match 2 -->
+        <article class="match-card match-finished">
+          <div class="match-header">
+            <span class="tag tag-gray">Terminé</span>
+            <span class="match-date">Sam. 26 avr. · 21h05</span>
+          </div>
+          <div class="match-body">
+            <div class="team">
+              <img src="OL.png" alt="Lyon" class="club-logo" />
+              <span class="team-name">Lyon</span>
+            </div>
+            <div class="match-score">
+              <span class="score-main">3 — 2</span>
+              <span class="score-ht">Mi-temps : 1 — 1</span>
+            </div>
+            <div class="team team-right">
+              <span class="team-name">Auxerre</span>
+              <img src="auxerre.png" alt="Auxerre" class="club-logo" />
+            </div>
+          </div>
+          <div class="match-footer">
+            <span>xG : 2.18 — 1.04</span>
+            <span>Possession : 58% — 42%</span>
+            <a href="#" class="btn-link">Analyse →</a>
+          </div>
+        </article>
+
+        <!-- Match 3 -->
+        <article class="match-card match-finished">
+          <div class="match-header">
+            <span class="tag tag-gray">Terminé</span>
+            <span class="match-date">Sam. 26 avr. · 21h05</span>
+          </div>
+          <div class="match-body">
+            <div class="team">
+              <img src="brest.png" alt="Brest" class="club-logo" />
+              <span class="team-name">Brest</span>
+            </div>
+            <div class="match-score">
+              <span class="score-main">3 — 3</span>
+              <span class="score-ht">Mi-temps : 1 — 2</span>
+            </div>
+            <div class="team team-right">
+              <span class="team-name">Lens</span>
+              <img src="lens.png" alt="Lens" class="club-logo" />
+            </div>
+          </div>
+          <div class="match-footer">
+            <span>xG : 1.92 — 2.44</span>
+            <span>Possession : 47% — 53%</span>
+            <a href="#" class="btn-link">Analyse →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ JOUEURS ══ -->
+  <section id="joueurs">
+    <div class="container">
+
+      <h2 class="section-title">Top <em>buteurs</em> — Saison 25/26</h2>
+
+      <div class="players-grid">
+
+        <div class="player-card">
+          <img src="lepaul.jpeg" alt="Estéban Lepaul" class="player-photo" />
+          <div class="player-info">
+            <span class="player-name">Estéban Lepaul</span>
+            <span class="player-club">Rennes · ATT</span>
+          </div>
+          <div class="player-stats">
+            <div class="pstat"><span class="pstat-val">18</span><span class="pstat-label">Buts</span></div>
+            <div class="pstat"><span class="pstat-val">15.2</span><span class="pstat-label">xG</span></div>
+            <div class="pstat"><span class="pstat-val">8.6</span><span class="pstat-label">Note</span></div>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <img src="pani.jpeg" alt="Joaquín Panichelli" class="player-photo" />
+          <div class="player-info">
+            <span class="player-name">Joaquín Panichelli</span>
+            <span class="player-club">Strasbourg · ATT</span>
+          </div>
+          <div class="player-stats">
+            <div class="pstat"><span class="pstat-val">16</span><span class="pstat-label">Buts</span></div>
+            <div class="pstat"><span class="pstat-val">13.8</span><span class="pstat-label">xG</span></div>
+            <div class="pstat"><span class="pstat-val">8.2</span><span class="pstat-label">Note</span></div>
+          </div>
+        </div>
+
+        <div class="player-card">
+          <img src="green.jpeg" alt="Mason Greenwood" class="player-photo" />
+          <div class="player-info">
+            <span class="player-name">Mason Greenwood</span>
+            <span class="player-club">Marseille · ATT</span>
+          </div>
+          <div class="player-stats">
+            <div class="pstat"><span class="pstat-val">15</span><span class="pstat-label">Buts</span></div>
+            <div class="pstat"><span class="pstat-val">12.1</span><span class="pstat-label">xG</span></div>
+            <div class="pstat"><span class="pstat-val">8.0</span><span class="pstat-label">Note</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ CLASSEMENT ══ -->
+  <section id="classement">
+    <div class="container">
+
+      <h2 class="section-title"><em>Classement</em> Ligue 1 · J31</h2>
+
+      <div class="table-wrapper">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Club</th>
+              <th>J</th>
+              <th>G</th>
+              <th>N</th>
+              <th>P</th>
+              <th>BP</th>
+              <th>BC</th>
+              <th>Diff</th>
+              <th>Pts</th>
+              <th>Forme</th>
+            </tr>
+          </thead>
+          <tbody>
+
+            <tr class="row-champion">
+              <td class="rank">1</td>
+              <td class="club-cell">
+                <img src="PSG.png" alt="PSG" class="club-logo-sm" /> PSG
+              </td>
+              <td>31</td><td>22</td><td>3</td><td>6</td>
+              <td>78</td><td>31</td>
+              <td class="positive">+47</td>
+              <td class="pts-bold">69</td>
+              <td class="forme">
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot win">G</span>
+              </td>
+            </tr>
+
+            <tr class="row-ucl">
+              <td class="rank">2</td>
+              <td class="club-cell">
+                <img src="lens.png" alt="Lens" class="club-logo-sm" /> RC Lens
+              </td>
+              <td>31</td><td>19</td><td>6</td><td>6</td>
+              <td>62</td><td>38</td>
+              <td class="positive">+24</td>
+              <td class="pts-bold">63</td>
+              <td class="forme">
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot loss">P</span>
+              </td>
+            </tr>
+
+            <tr class="row-ucl">
+              <td class="rank">3</td>
+              <td class="club-cell">
+                <img src="OL.png" alt="Lyon" class="club-logo-sm" /> Lyon
+              </td>
+              <td>31</td><td>17</td><td>6</td><td>8</td>
+              <td>58</td><td>44</td>
+              <td class="positive">+14</td>
+              <td class="pts-bold">57</td>
+              <td class="forme">
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot win">G</span>
+              </td>
+            </tr>
+
+            <tr class="row-ucl">
+              <td class="rank">4</td>
+              <td class="club-cell">
+                <img src="LOSC.png" alt="Lille" class="club-logo-sm" /> Lille
+              </td>
+              <td>31</td><td>17</td><td>6</td><td>8</td>
+              <td>55</td><td>40</td>
+              <td class="positive">+15</td>
+              <td class="pts-bold">57</td>
+              <td class="forme">
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+              </td>
+            </tr>
+
+            <tr class="row-uel">
+              <td class="rank">5</td>
+              <td class="club-cell">
+                <img src="rennes.svg" alt="Rennes" class="club-logo-sm" /> Rennes
+              </td>
+              <td>31</td><td>16</td><td>8</td><td>7</td>
+              <td>51</td><td>39</td>
+              <td class="positive">+12</td>
+              <td class="pts-bold">56</td>
+              <td class="forme">
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot draw">N</span>
+              </td>
+            </tr>
+
+            <tr class="row-uel">
+              <td class="rank">6</td>
+              <td class="club-cell">
+                <img src="OM.png" alt="Marseille" class="club-logo-sm" /> Marseille
+              </td>
+              <td>31</td><td>15</td><td>8</td><td>8</td>
+              <td>53</td><td>42</td>
+              <td class="positive">+11</td>
+              <td class="pts-bold">53</td>
+              <td class="forme">
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot win">G</span>
+              </td>
+            </tr>
+
+            <tr class="row-relegation">
+              <td class="rank">16</td>
+              <td class="club-cell">
+                <img src="auxerre.png" alt="Auxerre" class="club-logo-sm" /> Auxerre
+              </td>
+              <td>31</td><td>7</td><td>4</td><td>20</td>
+              <td>29</td><td>62</td>
+              <td class="negative">−33</td>
+              <td class="pts-bold">25</td>
+              <td class="forme">
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot win">G</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot loss">P</span>
+              </td>
+            </tr>
+
+            <tr class="row-relegation">
+              <td class="rank">17</td>
+              <td class="club-cell">
+                <img src="Nantes.png" alt="Nantes" class="club-logo-sm" /> Nantes
+              </td>
+              <td>31</td><td>5</td><td>5</td><td>21</td>
+              <td>24</td><td>65</td>
+              <td class="negative">−41</td>
+              <td class="pts-bold">20</td>
+              <td class="forme">
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot loss">P</span>
+              </td>
+            </tr>
+
+            <tr class="row-relegation">
+              <td class="rank">18</td>
+              <td class="club-cell">
+                <img src="metz.png" alt="Metz" class="club-logo-sm" /> Metz
+              </td>
+              <td>31</td><td>3</td><td>7</td><td>21</td>
+              <td>22</td><td>71</td>
+              <td class="negative">−49</td>
+              <td class="pts-bold">16</td>
+              <td class="forme">
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot loss">P</span>
+                <span class="forme-dot draw">N</span>
+                <span class="forme-dot loss">P</span>
+              </td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="nav-logo">FootData</span>
+          <p>Statistiques avancées pour les passionnés de football.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <a href="#matchs">Matchs</a>
+          <a href="#stats">Stats</a>
+          <a href="#joueurs">Joueurs</a>
+          <a href="#classement">Classement</a>
+        </div>
+        <div class="footer-links">
+          <h4>Données</h4>
+          <a href="#">Méthodologie xG</a>
+          <a href="#">API publique</a>
+          <a href="#">Sources</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FootData — Données non officielles</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

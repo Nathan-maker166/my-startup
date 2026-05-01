@@ -1,0 +1,153 @@
+/* ── CLASSEMENT ── */
+#classement {
+  background: var(--bg);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border2);
+  border-radius: var(--radius-lg);
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 700px;
+}
+
+.standings-table thead tr {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border2);
+}
+
+.standings-table th {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text3);
+  padding: 12px 14px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.standings-table th:nth-child(2) {
+  text-align: left;
+}
+
+.standings-table tbody tr {
+  border-bottom: 1px solid var(--border3);
+  transition: background var(--transition);
+}
+
+.standings-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.standings-table tbody tr:hover {
+  background: var(--surface);
+}
+
+.standings-table td {
+  padding: 11px 14px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text2);
+}
+
+/* Couleurs de ligne */
+.row-champion  { background: rgba(77, 255, 143, 0.04); }
+.row-ucl       { background: var(--ucl); }
+.row-uel       { background: var(--uel); }
+.row-relegation { background: var(--rel); }
+
+.rank {
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text3);
+  width: 32px;
+}
+
+.row-champion .rank { color: var(--accent); }
+
+.club-cell {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  text-align: left !important;
+  font-family: var(--font-head) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text) !important;
+  white-space: nowrap;
+}
+
+.pts-bold {
+  font-family: var(--font-head) !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  color: var(--text) !important;
+}
+
+.positive { color: var(--accent2) !important; }
+.negative { color: var(--red) !important; }
+
+/* Pastilles de forme */
+.forme {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+.forme-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  font-family: var(--font-head);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.forme-dot.win  { background: rgba(77, 255, 143, 0.15); color: var(--accent2); }
+.forme-dot.draw { background: var(--surface2);           color: var(--text3); }
+.forme-dot.loss { background: var(--red-bg);             color: var(--red); }
+
+/* Légende */
+.standings-legend {
+  display: flex;
+  gap: 20px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text3);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.legend-dot.ucl { background: rgba(77, 143, 255, 0.5); }
+.legend-dot.uel { background: rgba(255, 165, 77, 0.5); }
+.legend-dot.rel { background: rgba(255, 77, 106, 0.5); }
